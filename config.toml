@@ -1,0 +1,8 @@
+[theme]
+primaryColor="#ff7f0e"             # Bright orange highlights
+backgroundColor="#fdf6e3"          # Soft cream background
+secondaryBackgroundColor="#ffffff" # White panels
+textColor="#333333"                # Slightly lighter text
+font="sans serif"
+
+
